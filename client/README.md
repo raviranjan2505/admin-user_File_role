@@ -1,3 +1,12 @@
+npm init -y
+npm install express mongoose bcryptjs jsonwebtoken cors dotenv multer
+npm install -D nodemon
+
+
+cd client
+npm create vite@latest react .
+npm install axios react-router-dom zod @hookform/resolvers react-hook-form
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
