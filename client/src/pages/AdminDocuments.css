@@ -1,0 +1,133 @@
+/* Main layout */
+.admin-doc-container {
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.admin-doc-card {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.admin-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Document list */
+.doc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Individual document card */
+.doc-item {
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.doc-info {
+  flex: 1;
+}
+
+.doc-info h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.status {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Status badges */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background: #fde68a;
+  color: #92400e;
+}
+
+.status-badge.approved {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.status-badge.rejected {
+  background: #fecaca;
+  color: #991b1b;
+}
+
+/* Image preview */
+.doc-image {
+  width: 120px;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.approve-btn {
+  background: #4ade80;
+  color: white;
+}
+
+.approve-btn:hover {
+  background: #22c55e;
+}
+
+.reject-btn {
+  background: #f87171;
+  color: white;
+}
+
+.reject-btn:hover {
+  background: #ef4444;
+}
+
+/* No data text */
+.no-data {
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+  margin-top: 20px;
+}

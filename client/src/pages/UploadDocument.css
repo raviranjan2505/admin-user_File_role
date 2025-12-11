@@ -1,0 +1,73 @@
+/* Main page container */
+.upload-container {
+  min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+/* Card styling */
+.upload-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 450px;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.upload-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Upload wrapper */
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* File input */
+.file-input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fafafa;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.file-input:hover {
+  border-color: #4f46e5;
+}
+
+.file-input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.3);
+}
+
+/* Upload button */
+.upload-btn {
+  width: 100%;
+  background: #4f46e5;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-btn:hover {
+  background: #4338ca;
+}
